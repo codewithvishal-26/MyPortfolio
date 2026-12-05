@@ -31,6 +31,10 @@
   height: auto;
 }
 
+.projects-heading-img-div svg {
+  mix-blend-mode: multiply;
+}
+
 .projects-heading-text {
   font-size: 56px;
   font-weight: 400;

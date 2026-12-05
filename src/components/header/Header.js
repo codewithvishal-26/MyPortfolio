@@ -89,7 +89,7 @@ class Header extends Component {
                     activeClassName="active-link"
                     onClick={this.closeMobileMenu}
                   >
-                    Open Source
+                    Personal Project
                   </NavLink>
                 </li>
                 <li>

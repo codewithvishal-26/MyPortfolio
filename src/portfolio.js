@@ -24,8 +24,7 @@ const greeting = {
   nickname: "AI Automation & Test Engineer",
   subTitle:
     "MCA student & Ex-Wipro professional specializing in AI-driven test automation. Building intelligent, self-healing frameworks with Selenium, Playwright, and API testing — powered by AI to ship reliable software faster.",
-  resumeLink:
-    "https://drive.google.com/file/d/12uYl4PN6tEVzxyMevx-aJB2Bvjp6vUDo/view?usp=sharing",
+  resumeLink: "./resume.pdf",
   portfolio_repository: "https://github.com/codewithvishal-26?tab=repositories",
   githubProfile: "https://github.com/codewithvishal-26",
 };
@@ -506,7 +505,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "My projects make use of a wide range of modern technologies, combining test automation frameworks with strong analytical and development tools. My best experience lies in building automated test suites and API validation frameworks using Selenium, Playwright, and Postman, integrated with AI-driven self-healing and smart test generation. I have also worked on developing and testing dynamic web applications using technologies like HTML, CSS, JavaScript, Node.js, MongoDB, and React, applying automation practices across the full development lifecycle.",
+    "Explore my public GitHub projects, including Selenium and Playwright automation frameworks, API testing tools, Java programs, and web applications.",
   avatar_image_path: "projects_image.svg",
 };
 

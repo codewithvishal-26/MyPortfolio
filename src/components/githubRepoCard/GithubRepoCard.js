@@ -32,15 +32,17 @@ export default function GithubRepoCard({ repo, theme }) {
             </p>
           </div>
           <p className="repo-description" style={{ color: theme.text }}>
-            {repo.description}
+            {repo.description || "No description provided."}
           </p>
           <div className="repo-details">
-            <p
-              className="repo-creation-date subTitle"
-              style={{ color: theme.secondaryText }}
-            >
-              Created on {repo.createdAt.split("T")[0]}
-            </p>
+            {repo.updatedAt && (
+              <p
+                className="repo-creation-date subTitle"
+                style={{ color: theme.secondaryText }}
+              >
+                Updated {repo.updatedAt.split("T")[0]}
+              </p>
+            )}
             <ProjectLanguages
               className="repo-languages"
               logos={repo.languages}

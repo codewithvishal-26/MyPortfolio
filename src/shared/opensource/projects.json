@@ -1,95 +1,150 @@
 {
   "data": [
     {
-      "id": "R_kgDOJWL0-g",
-      "name": "Stone-Paper-Scissors",
-      "createdAt": "2024-04-13T04:18:19Z",
+      "id": "Playwright_Automation_Framework",
+      "name": "Playwright_Automation_Framework",
+      "updatedAt": "2026-11-21T17:04:26Z",
+      "url": "https://github.com/codewithvishal-26/Playwright_Automation_Framework",
+      "description": null,
+      "languages": [
+        {
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
+        }
+      ]
+    },
+    {
+      "id": "QA_Playwright",
+      "name": "QA_Playwright",
+      "updatedAt": "2026-11-15T17:27:57Z",
+      "url": "https://github.com/codewithvishal-26/QA_Playwright",
+      "description": "CI/CD Pipeline Implementation",
+      "languages": [
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        }
+      ]
+    },
+    {
+      "id": "MyPortfolio",
+      "name": "MyPortfolio",
+      "updatedAt": "2026-09-13T18:14:39Z",
+      "url": "https://github.com/codewithvishal-26/MyPortfolio",
+      "description": "My personal portfolio website.",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "iconifyClass": "logos-javascript"
+        }
+      ]
+    },
+    {
+      "id": "Selenium-Test-Framework",
+      "name": "Selenium-Test-Framework",
+      "updatedAt": "2026-11-21T20:13:50Z",
+      "url": "https://github.com/codewithvishal-26/Selenium-Test-Framework",
+      "description": null,
+      "languages": [
+        {
+          "name": "Java",
+          "iconifyClass": "logos-java"
+        }
+      ]
+    },
+    {
+      "id": "ecommerce-api-tests",
+      "name": "ecommerce-api-tests",
+      "updatedAt": "2026-06-24T07:06:09Z",
+      "url": "https://github.com/codewithvishal-26/ecommerce-api-tests",
+      "description": "Industry Level E-Commerce API Testing Framework",
+      "languages": []
+    },
+    {
+      "id": "expense-tracker",
+      "name": "expense-tracker",
+      "updatedAt": "2026-05-17T15:46:02Z",
+      "url": "https://github.com/codewithvishal-26/expense-tracker",
+      "description": null,
+      "languages": [
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        }
+      ]
+    },
+    {
+      "id": "Core_Java_Programs",
+      "name": "Core_Java_Programs",
+      "updatedAt": "2025-12-04T00:00:00Z",
+      "url": "https://github.com/codewithvishal-26/Core_Java_Programs",
+      "description": "Complete Core Java Programs from Beginner to Advance",
+      "languages": [
+        {
+          "name": "Java",
+          "iconifyClass": "logos-java"
+        }
+      ]
+    },
+    {
+      "id": "Quality-Analyst-Testing-",
+      "name": "Quality-Analyst-Testing-",
+      "updatedAt": "2025-09-04T00:00:00Z",
+      "url": "https://github.com/codewithvishal-26/Quality-Analyst-Testing-",
+      "description": null,
+      "languages": [
+        {
+          "name": "HTML",
+          "iconifyClass": "logos-html-5"
+        }
+      ]
+    },
+    {
+      "id": "Stone-Paper-Scissor",
+      "name": "Stone-Paper-Scissor",
+      "updatedAt": "2025-05-27T00:00:00Z",
       "url": "https://github.com/codewithvishal-26/Stone-Paper-Scissor",
-      "description": "🪨📄✂️ A simple game of Stone-Paper-Scissors built with HTML, CSS Javascript.",
-      "isFork": false,
+      "description": "A simple Stone-Paper-Scissors game built with HTML, CSS, and JavaScript.",
       "languages": [
         {
-          "name": "HTML",
-          "iconifyClass": "logos-python"
-        },
-        {
-          "name": "CSS",
-          "iconifyClass": "simple-icons:shell"
-        },
-        {
           "name": "JavaScript",
-          "iconifyClass": "logos-jupyter"
+          "iconifyClass": "logos-javascript"
         }
       ]
     },
     {
-      "id": "R_kgDOG_vYHA",
+      "id": "Tic-Tac-Toe",
       "name": "Tic-Tac-Toe",
-      "createdAt": "2024-05-13T20:41:33Z",
+      "updatedAt": "2025-05-27T00:00:00Z",
       "url": "https://github.com/codewithvishal-26/Tic-Tac-Toe",
-      "description": "🎮 A simple Tic-Tac-Toe game built with HTML, CSS, and JavaScript.",
-      "isFork": false,
+      "description": "A simple Tic-Tac-Toe game built with HTML, CSS, and JavaScript.",
       "languages": [
-        {
-          "name": "HTML",
-          "iconifyClass": "logos-python"
-        },
-        {
-          "name": "CSS",
-          "iconifyClass": "simple-icons:shell"
-        },
-        {
-          "name": "JavaScript",
-          "iconifyClass": "logos-jupyter"
-        }
-      ]
-    },
-    {
-      "id": "MDEwOlJlcG9zaXRvcnkyNDU0NjcyNzQ=",
-      "name": "masterPortfolio",
-      "createdAt": "2020-03-06T16:26:54Z",
-      "url": "https://github.com/ashutosh1919/masterPortfolio",
-      "description": "🔥 The Complete Customizable Software Developer Portfolio Template which lets you showcase your work and provides each and every detail about you as Software Developer.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "HTML",
-          "iconifyClass": "logos-html-5"
-        },
-        {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
-        },
         {
           "name": "JavaScript",
           "iconifyClass": "logos-javascript"
-        },
-        {
-          "name": "Dockerfile",
-          "iconifyClass": "simple-icons:docker"
         }
       ]
     },
     {
-      "id": "R_kgDOG0_8uQ",
+      "id": "Spotify-Clone",
       "name": "Spotify-Clone",
-      "createdAt": "2024-07-11T14:50:20Z",
+      "updatedAt": "2025-04-01T00:00:00Z",
       "url": "https://github.com/codewithvishal-26/Spotify-Clone",
-      "description": "🎵 A Spotify clone built with React, Redux, and the Spotify API. It allows users to search for songs, create playlists, and listen to music.",
-      "isFork": false,
+      "description": "A Spotify clone built with HTML and CSS.",
       "languages": [
         {
           "name": "HTML",
           "iconifyClass": "logos-html-5"
-        },
-        {
-          "name": "CSS",
-          "iconifyClass": "logos-css-3"
-        },
-        {
-          "name": "Shell",
-          "iconifyClass": "simple-icons:shell"
-        },
+        }
+      ]
+    },
+    {
+      "id": "Simon-Game",
+      "name": "Simon-Game",
+      "updatedAt": "2025-03-15T00:00:00Z",
+      "url": "https://github.com/codewithvishal-26/Simon-Game",
+      "description": "A fun Simon Game built with HTML, CSS, and JavaScript.",
+      "languages": [
         {
           "name": "JavaScript",
           "iconifyClass": "logos-javascript"
@@ -97,26 +152,25 @@
       ]
     },
     {
-      "id": "R_kgDOGcPKSQ",
-      "name": "Simon-Game",
-      "createdAt": "2024-08-26T17:56:07Z",
-      "url": "https://github.com/codewithvishal-26/Simon-Game",
-      "description": "🎮 A simple Simon Game built with HTML, CSS, and JavaScript. It challenges players to repeat a sequence of colors and sounds.",
-      "isFork": false,
+      "id": "Web_Dev",
+      "name": "Web_Dev",
+      "updatedAt": "2025-03-02T00:00:00Z",
+      "url": "https://github.com/codewithvishal-26/Web_Dev",
+      "description": "Web development projects.",
       "languages": [
         {
           "name": "HTML",
-          "iconifyClass": "logos-python"
-        },
-        {
-          "name": "CSS",
-          "iconifyClass": "simple-icons:shell"
-        },
-        {
-          "name": "JavaScript",
-          "iconifyClass": "logos-jupyter"
+          "iconifyClass": "logos-html-5"
         }
       ]
+    },
+    {
+      "id": "DANLC_Practice",
+      "name": "DANLC_Practice",
+      "updatedAt": "2024-10-17T00:00:00Z",
+      "url": "https://github.com/codewithvishal-26/DANLC_Practice",
+      "description": null,
+      "languages": []
     }
   ]
 }
